@@ -26,12 +26,12 @@
       "since": "2026-11-11"
     }
   },
-  "body_sha256": "776731c4d962cc4abc6e3acc66c52bb4cfb7d61e1b0996639b2dfa99d36d7483",
+  "body_sha256": "c23ee83a7a23a9e9bdafd883e8308df813eab2e5b5b7b2b17861939713075d64",
   "candidates": {
     "andrew/ultimate-awesome": {
       "coordinate": "andrew/ultimate-awesome",
       "description": "Every awesome list on every topic, including awesome lists of awesome lists, updated daily.",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "andrew/ultimate-awesome",
       "sources": [
@@ -40,22 +40,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -258,7 +258,7 @@
     "bruceskingle/bruce-quiz-party": {
       "coordinate": "bruceskingle/bruce-quiz-party",
       "description": "A quiz party Application",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "bruceskingle/bruce-quiz-party",
       "sources": [
@@ -267,22 +267,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -2031,39 +2031,6 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
-          "status": "unsupported"
-        }
-      }
-    },
-    "cauchyq/moon-raptorq": {
-      "coordinate": "cauchyQ/moon-raptorq",
-      "description": "Pure MoonBit RFC 6330 RaptorQ with sparse inactivation, full OTI metadata and interoperability checks",
-      "first_seen": "2026-11-29",
-      "kind": "github",
-      "module": "cauchyQ/moon-raptorq",
-      "repository": "cauchyQ/moon-raptorq",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2026-11-29",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2026-11-29",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2026-11-29",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2026-11-29",
           "status": "unsupported"
         }
       }
@@ -4410,6 +4377,39 @@
         }
       }
     },
+    "clhhhhhh/moon-grib": {
+      "coordinate": "clhhhhhh/moon-grib",
+      "description": "GRIB2 archive decoder and geographic window query library",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "clhhhhhh/moon-grib",
+      "repository": "clhhhhhh/moon-grib",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        }
+      }
+    },
     "clhhhhhh/moon-hprof": {
       "coordinate": "clhhhhhh/moon-hprof",
       "description": "Experimental HPROF heap dump parser for MoonBit.",
@@ -4472,6 +4472,38 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
+          "status": "unsupported"
+        }
+      }
+    },
+    "clhhhhhh/moon-tool-check": {
+      "coordinate": "clhhhhhh/moon-tool-check",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "clbbbb/moon-tool-check",
+      "repository": "clhhhhhh/moon-tool-check",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -4641,6 +4673,39 @@
         }
       }
     },
+    "cn-cheems/moongraft": {
+      "coordinate": "cn-cheems/MoonGraft",
+      "description": "Create and track projects from pinned templates and adopt reviewed upgrades while preserving local changes.",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "cn-cheems/moongraft",
+      "repository": "cn-cheems/MoonGraft",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        }
+      }
+    },
     "cn-cheems/moonnavkit": {
       "coordinate": "cn-cheems/moonnavkit",
       "description": "Weighted path planning, multi-goal flow fields, and search visualization for MoonBit.",
@@ -4707,6 +4772,39 @@
         }
       }
     },
+    "cn-hww/moonnbreview": {
+      "coordinate": "cn-hww/moonnbreview",
+      "description": "Notebook semantic change review and explicit CI policies",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "cn-hww/moonnbreview",
+      "repository": "cn-hww/moonnbreview",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        }
+      }
+    },
     "cn-nnzy/mbglot": {
       "coordinate": "cn-nnzy/mbglot",
       "description": "Offline language identification for MoonBit, ported from franc-min",
@@ -4740,6 +4838,39 @@
         }
       }
     },
+    "cn-nnzy/mtyuejian": {
+      "coordinate": "cn-nnzy/mtyuejian",
+      "description": "Offline, explainable OSV version-range assessment for MoonBit tools.",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "cn-nnzy/mtyuejian",
+      "repository": "cn-nnzy/mtyuejian",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        }
+      }
+    },
     "cn-wn/moonfetchledger": {
       "coordinate": "cn-wn/moonfetchledger",
       "description": "Verified cross-version file updates, block-integrity audits and sparse recovery for existing clients.",
@@ -4769,6 +4900,39 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
+          "status": "unsupported"
+        }
+      }
+    },
+    "cn-wn/moongqlimpact": {
+      "coordinate": "cn-wn/MoonGqlImpact",
+      "description": "Trace GraphQL input and output compatibility regressions to client operations.",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "cn-wn/moongqlimpact",
+      "repository": "cn-wn/MoonGqlImpact",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -4868,6 +5032,39 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
+          "status": "unsupported"
+        }
+      }
+    },
+    "cn-xjr/mooncellmerge": {
+      "coordinate": "cn-xjr/MoonCellMerge",
+      "description": "Conservative cell-ID-aware Jupyter notebook three-way merge and review",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "cn-xjr/mooncellmerge",
+      "repository": "cn-xjr/MoonCellMerge",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -5000,6 +5197,39 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
+          "status": "unsupported"
+        }
+      }
+    },
+    "code3055/moon-graph-ledger": {
+      "coordinate": "code3055/moon-graph-ledger",
+      "description": "Deterministic graph data ledger, audit and regression analysis",
+      "first_seen": "2026-11-30",
+      "kind": "github",
+      "module": "code3055/moon-graph-ledger",
+      "repository": "code3055/moon-graph-ledger",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -9817,7 +10047,7 @@
     },
     "enhansome/ultimate-enhansome": {
       "coordinate": "enhansome/ultimate-enhansome",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "enhansome/ultimate-enhansome",
       "sources": [
@@ -9826,22 +10056,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -10553,7 +10783,7 @@
     "gabmacn/source-sentry": {
       "coordinate": "gabmacn/source-sentry",
       "description": "Tracks documentation and records against the repository sources they describe.",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "gabmacn/source-sentry",
       "sources": [
@@ -10562,22 +10792,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -12145,7 +12375,7 @@
     "nilesh-patil/sciart": {
       "coordinate": "nilesh-patil/sciart",
       "description": "Real-time science art for the terminal : physics, chemistry, biology, Earth and space",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "nilesh-patil/sciart",
       "sources": [
@@ -12154,22 +12384,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -12303,7 +12533,7 @@
     "tienduc120/overlay-monitor": {
       "coordinate": "tienduc120/overlay-monitor",
       "description": "A small Windows overlay that shows FPS and CPU, GPU, and memory load and temperature over your desktop and borderless games. One Rust app with no injection, in place of HWiNFO + RTSS + DesktopOverlayHost.",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
       "kind": "github",
       "repository": "tienduc120/overlay-monitor",
       "sources": [
@@ -12312,22 +12542,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2026-11-29",
+          "since": "2026-11-30",
           "status": "unsupported"
         }
       }
@@ -12588,6 +12818,6 @@
       }
     }
   },
-  "catalog_updated": "2026-11-29",
+  "catalog_updated": "2026-11-30",
   "version": 1
 }
