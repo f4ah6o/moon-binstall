@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-11-30 UTC
+Last updated: 2026-12-01 UTC
 
 ## Verified CLIs
 
@@ -14,7 +14,9 @@ Last updated: 2026-11-30 UTC
 | moon-binstall | f4ah6o/moon-binstall | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-binstall` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
+| moonlibsync | YKDshaxing/moonlibsync | ✓ | — | — | — | `moon binstall YKDshaxing/moonlibsync` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
+| yamlstar | yaml/yamlstar | — | ✓ | — | — | `moon binstall yaml/yamlstar` |
 
 ## Detection
 
@@ -24,9 +26,9 @@ Last updated: 2026-11-30 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 387
-- Verified CLIs: 5
-- Unsupported candidates: 381
+- Candidates tracked: 419
+- Verified CLIs: 7
+- Unsupported candidates: 411
 - Unknown results: 0
 - Adoption entries: 3
 - Reference mentions: 0
