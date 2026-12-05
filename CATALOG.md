@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-04 UTC
+Last updated: 2026-12-05 UTC
 
 ## Verified CLIs
 
@@ -14,7 +14,6 @@ Last updated: 2026-12-04 UTC
 | moon-binstall | f4ah6o/moon-binstall | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-binstall` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
-| moonboost | Juwan-Hwang/moonboost | ✓ | — | — | — | `moon binstall Juwan-Hwang/moonboost` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
 
 ## Detection
@@ -25,10 +24,10 @@ Last updated: 2026-12-04 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 419
-- Verified CLIs: 6
-- Unsupported candidates: 412
-- Unknown results: 0
+- Candidates tracked: 420
+- Verified CLIs: 5
+- Unsupported candidates: 413
+- Unknown results: 1
 - Adoption entries: 3
 - Reference mentions: 0
 
@@ -39,6 +38,12 @@ Last updated: 2026-12-04 UTC
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
+
+## Unknown
+
+| CLI | Coordinate | Reason |
+|---|---|---|
+| agent-task-loop | PerfectPan/agent-task-loop | linux-x86_64: unexpected API response |
 
 ## Limitations
 
