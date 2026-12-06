@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-05 UTC
+Last updated: 2026-12-06 UTC
 
 ## Verified CLIs
 
@@ -26,8 +26,8 @@ Last updated: 2026-12-05 UTC
 
 - Candidates tracked: 420
 - Verified CLIs: 5
-- Unsupported candidates: 413
-- Unknown results: 1
+- Unsupported candidates: 414
+- Unknown results: 0
 - Adoption entries: 3
 - Reference mentions: 0
 
@@ -38,12 +38,6 @@ Last updated: 2026-12-05 UTC
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
-
-## Unknown
-
-| CLI | Coordinate | Reason |
-|---|---|---|
-| agent-task-loop | PerfectPan/agent-task-loop | linux-x86_64: unexpected API response |
 
 ## Limitations
 
