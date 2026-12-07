@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-06 UTC
+Last updated: 2026-12-07 UTC
 
 ## Verified CLIs
 
