@@ -4,12 +4,14 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-09 UTC
+Last updated: 2026-12-10 UTC
 
 ## Verified CLIs
 
 | CLI | Repository | Linux x64 | Linux ARM64 | macOS x64 | macOS ARM64 | Install |
 |---|---|---|---|---|---|---|
+| bpmn | f4ah6o/bpmn.mbt | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/bpmn.mbt` |
+| c4-excalidraw | f4ah6o/c4-excalidraw | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/c4-excalidraw` |
 | dsh | f4ah6o/dsh.mbt | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/dsh.mbt` |
 | moon-binstall | f4ah6o/moon-binstall | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-binstall` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
@@ -24,17 +26,19 @@ Last updated: 2026-12-09 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 421
-- Verified CLIs: 5
+- Candidates tracked: 423
+- Verified CLIs: 7
 - Unsupported candidates: 415
 - Unknown results: 0
-- Adoption entries: 3
+- Adoption entries: 5
 - Reference mentions: 0
 
 ## Adoption
 
 | Repository | Class | Evidence |
 |---|---|---|
+| f4ah6o/bpmn.mbt | integration | README.md: moon binstall f4ah6o/bpmn.mbt; moon-binstall.json |
+| f4ah6o/c4-excalidraw | integration | README.md: moon binstall f4ah6o/c4-excalidraw; moon-binstall.json |
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
