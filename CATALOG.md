@@ -26,10 +26,10 @@ Last updated: 2026-12-16 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 423
+- Candidates tracked: 411
 - Verified CLIs: 7
-- Unsupported candidates: 413
-- Unknown results: 2
+- Unsupported candidates: 403
+- Unknown results: 0
 - Adoption entries: 5
 - Reference mentions: 0
 
@@ -42,13 +42,6 @@ Last updated: 2026-12-16 UTC
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
-
-## Unknown
-
-| CLI | Coordinate | Reason |
-|---|---|---|
-| agent-task-loop | PerfectPan/agent-task-loop | linux-x86_64: unexpected API response |
-| svgo | PerfectPan/svgo.mbt | linux-x86_64: unexpected API response |
 
 ## Limitations
 
