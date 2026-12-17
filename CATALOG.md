@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-16 UTC
+Last updated: 2026-12-17 UTC
 
 ## Verified CLIs
 
@@ -17,6 +17,7 @@ Last updated: 2026-12-16 UTC
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
+| wasm2moon | f4ah6o/wasm2moon | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/wasm2moon` |
 
 ## Detection
 
@@ -26,11 +27,11 @@ Last updated: 2026-12-16 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 411
-- Verified CLIs: 7
-- Unsupported candidates: 403
+- Candidates tracked: 425
+- Verified CLIs: 8
+- Unsupported candidates: 416
 - Unknown results: 0
-- Adoption entries: 5
+- Adoption entries: 6
 - Reference mentions: 0
 
 ## Adoption
@@ -42,6 +43,7 @@ Last updated: 2026-12-16 UTC
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
+| f4ah6o/wasm2moon | integration | moon-binstall.json |
 
 ## Limitations
 
