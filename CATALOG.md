@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-18 UTC
+Last updated: 2026-12-19 UTC
 
 ## Verified CLIs
 
@@ -14,6 +14,7 @@ Last updated: 2026-12-18 UTC
 | c4-excalidraw | f4ah6o/c4-excalidraw | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/c4-excalidraw` |
 | dsh | f4ah6o/dsh.mbt | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/dsh.mbt` |
 | moon-binstall | f4ah6o/moon-binstall | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-binstall` |
+| moon-fuzz | f4ah6o/moon-fuzz | ✓ | ✓ | ✓ | ✓ | `moon binstall f4ah6o/moon-fuzz` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
@@ -27,11 +28,11 @@ Last updated: 2026-12-18 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 426
-- Verified CLIs: 8
+- Candidates tracked: 427
+- Verified CLIs: 9
 - Unsupported candidates: 417
 - Unknown results: 0
-- Adoption entries: 6
+- Adoption entries: 7
 - Reference mentions: 0
 
 ## Adoption
@@ -42,6 +43,7 @@ Last updated: 2026-12-18 UTC
 | f4ah6o/c4-excalidraw | integration | README.md: moon binstall f4ah6o/c4-excalidraw; moon-binstall.json |
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
+| f4ah6o/moon-fuzz | adoption | README.md: moon binstall f4ah6o/moon-fuzz |
 | f4ah6o/moon-wipe | integration | moon-binstall.json |
 | f4ah6o/unwasm | integration | moon-binstall.json |
 
