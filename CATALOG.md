@@ -4,19 +4,19 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-21 UTC
+Last updated: 2026-12-22 UTC
 
 ## Verified CLIs
 
 | CLI | Repository | Linux x64 | Linux ARM64 | macOS x64 | macOS ARM64 | Install |
 |---|---|---|---|---|---|---|
+| bpmn | f4ah6o/bpmn.mbt | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/bpmn.mbt` |
 | c4-excalidraw | f4ah6o/c4-excalidraw | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/c4-excalidraw` |
 | dsh | f4ah6o/dsh.mbt | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/dsh.mbt` |
 | moon-binstall | f4ah6o/moon-binstall | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-binstall` |
 | moon-fuzz | f4ah6o/moon-fuzz | ✓ | ✓ | ✓ | ✓ | `moon binstall f4ah6o/moon-fuzz` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
-| moonboost | Juwan-Hwang/moonboost | ✓ | — | — | — | `moon binstall Juwan-Hwang/moonboost` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
 | unwasm | f4ah6o/unwasm | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/unwasm` |
 
@@ -28,9 +28,9 @@ Last updated: 2026-12-21 UTC
 
 ## Scan Summary
 
-- Candidates tracked: 427
+- Candidates tracked: 428
 - Verified CLIs: 9
-- Unsupported candidates: 417
+- Unsupported candidates: 418
 - Unknown results: 0
 - Adoption entries: 7
 - Reference mentions: 0
