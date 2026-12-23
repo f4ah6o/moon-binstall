@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-22 UTC
+Last updated: 2026-12-23 UTC
 
 ## Verified CLIs
 
@@ -17,6 +17,7 @@ Last updated: 2026-12-22 UTC
 | moon-fuzz | f4ah6o/moon-fuzz | ✓ | ✓ | ✓ | ✓ | `moon binstall f4ah6o/moon-fuzz` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
+| tracecite | Freakz2z/tracecite | ✓ | — | — | — | `moon binstall Freakz2z/tracecite` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
 | unwasm | f4ah6o/unwasm | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/unwasm` |
 
@@ -29,8 +30,8 @@ Last updated: 2026-12-22 UTC
 ## Scan Summary
 
 - Candidates tracked: 428
-- Verified CLIs: 9
-- Unsupported candidates: 418
+- Verified CLIs: 10
+- Unsupported candidates: 417
 - Unknown results: 0
 - Adoption entries: 7
 - Reference mentions: 0
