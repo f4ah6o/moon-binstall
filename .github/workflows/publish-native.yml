@@ -23,7 +23,7 @@ jobs:
     outputs:
       release_tag: ${{ steps.resolve.outputs.release_tag }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Release guard unit tests
@@ -64,7 +64,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: hustcer/setup-moonbit@v1
       - name: Resolve dependencies
         run: moon update
@@ -92,7 +92,7 @@ jobs:
           install -m 755 "release/moon-binstall-${{ matrix.platform }}" "$RUNNER_TEMP/moon-extra-bin/moon-binstall"
           expected="$(python3 scripts/release_version.py read --kind moon-binstall)"
           PATH="$RUNNER_TEMP/moon-extra-bin:$PATH" moon binstall --version | grep -x "moon-binstall ${expected#v}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: native-${{ matrix.platform }}
           path: release/*
@@ -105,10 +105,10 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           pattern: native-*
           path: release

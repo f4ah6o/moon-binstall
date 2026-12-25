@@ -280,7 +280,7 @@ test "artifact templates accept Cargo whitespace and supported target facts" {
 
 ///|
 test "artifact template scanners handle long literals and padded placeholders" {
-  let literal_builder = StringBuilder(size_hint=65536)
+  let literal_builder = StringBuilder(capacity=65536)
   for i = 0; i < 32768; i = i + 1 {
     literal_builder.write_char('x')
   }
@@ -302,7 +302,7 @@ test "artifact template scanners handle long literals and padded placeholders" {
   assert_true(expanded.has_suffix(literal))
   assert_eq(expanded.length(), literal.length() * 2 + "linux-x86_64".length())
 
-  let whitespace_builder = StringBuilder(size_hint=32768)
+  let whitespace_builder = StringBuilder(capacity=32768)
   for i = 0; i < 16384; i = i + 1 {
     whitespace_builder.write_char(' ')
   }

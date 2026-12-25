@@ -540,7 +540,7 @@ fn expand_template(
   for c in template {
     chars.push(c)
   }
-  let result = StringBuilder(size_hint=template.length())
+  let result = StringBuilder(capacity=template.length())
   let mut index = 0
   while index < chars.length() {
     let current = chars[index]

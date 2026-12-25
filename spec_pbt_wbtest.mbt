@@ -43,7 +43,7 @@ priv struct QcToken(String)
 fn qc_alphabet_generator(alphabet : String) -> @quickcheck.Generator[String] {
   let chars = alphabet.iter().map(c => c.to_string()).collect()
   @quickcheck.sized(size => {
-    @quickcheck.int_range(0, size.max(0)).flat_map(n => {
+    @quickcheck.int_range(0, size.max(0), inclusive=false).flat_map(n => {
       @quickcheck.elements(chars).array_with_size(n).map(xs => xs.join(""))
     })
   })
@@ -89,14 +89,14 @@ impl @quickcheck.Arbitrary for QcCoordinate with fn arbitrary(size, state) {
       }
     }).join("/")
   }
-  let mut input = path(@quickcheck.int_range(0, 6).run(size, state))
+  let mut input = path(@quickcheck.int_range(0, 6, inclusive=false).run(size, state))
   if @quickcheck.gen(state~) {
     input += "@" + token()
   }
-  if @quickcheck.int_range(0, 9).run(size, state) == 0 {
+  if @quickcheck.int_range(0, 9, inclusive=false).run(size, state) == 0 {
     input += "@" + token()
   }
-  { module_path: path(@quickcheck.int_range(0, 3).run(size, state)), input, }
+  { module_path: path(@quickcheck.int_range(0, 3, inclusive=false).run(size, state)), input, }
 }
 
 ///|
