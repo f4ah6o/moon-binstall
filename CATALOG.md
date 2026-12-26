@@ -4,7 +4,7 @@ Automatically discovered MoonBit CLI binaries.
 
 Compatibility is determined by `moon binstall --dry-run`.
 
-Last updated: 2026-12-25 UTC
+Last updated: 2026-12-26 UTC
 
 ## Verified CLIs
 
@@ -17,7 +17,6 @@ Last updated: 2026-12-25 UTC
 | moon-fuzz | f4ah6o/moon-fuzz | ✓ | ✓ | ✓ | ✓ | `moon binstall f4ah6o/moon-fuzz` |
 | moon-release | dijdzv/moon-release | ✓ | — | — | — | `moon binstall dijdzv/moon-release` |
 | moon-wipe | f4ah6o/moon-wipe | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/moon-wipe` |
-| moond | wsafight/moond | ✓ | — | — | — | `moon binstall wsafight/moond` |
 | turtles | gpui-mbt/turtles.mbt | ✓ | ✓ | — | ✓ | `moon binstall gpui-mbt/turtles.mbt` |
 | unwasm | f4ah6o/unwasm | ✓ | ✓ | — | ✓ | `moon binstall f4ah6o/unwasm` |
 
@@ -30,8 +29,8 @@ Last updated: 2026-12-25 UTC
 ## Scan Summary
 
 - Candidates tracked: 428
-- Verified CLIs: 10
-- Unsupported candidates: 417
+- Verified CLIs: 9
+- Unsupported candidates: 418
 - Unknown results: 0
 - Adoption entries: 7
 - Reference mentions: 0
@@ -41,12 +40,12 @@ Last updated: 2026-12-25 UTC
 | Repository | Class | Evidence |
 |---|---|---|
 | f4ah6o/bpmn.mbt | integration | README.md: moon binstall f4ah6o/bpmn.mbt; moon-binstall.json |
-| f4ah6o/c4-excalidraw | integration | .github/workflows/release.yml: workflow references moon-binstall; README.md: moon binstall f4ah6o/c4-excalidraw; moon-binstall.json |
+| f4ah6o/c4-excalidraw | integration | README.md: moon binstall f4ah6o/c4-excalidraw; moon-binstall.json |
 | f4ah6o/dsh.mbt | adoption | README.md: moon binstall f4ah6o/dsh.mbt; README.md: moon binstall f4ah6o/dsh/cmd/dsh |
 | f4ah6o/electron.mbt | integration | moon-binstall.json |
-| f4ah6o/moon-fuzz | adoption | .github/workflows/release-cli.yml: workflow references moon-binstall; README.md: moon binstall f4ah6o/moon-fuzz |
-| f4ah6o/moon-wipe | integration | .github/workflows/ci.yml: workflow references moon-binstall; .github/workflows/release.yml: workflow references moon-binstall; moon-binstall.json |
-| f4ah6o/unwasm | integration | .github/workflows/publish-native.yml: workflow references moon-binstall; moon-binstall.json |
+| f4ah6o/moon-fuzz | adoption | README.md: moon binstall f4ah6o/moon-fuzz |
+| f4ah6o/moon-wipe | integration | moon-binstall.json |
+| f4ah6o/unwasm | integration | moon-binstall.json |
 
 ## Limitations
 
