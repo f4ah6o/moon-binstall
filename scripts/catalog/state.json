@@ -7,7 +7,7 @@
         "moon-binstall.json"
       ],
       "repository": "f4ah6o/bpmn.mbt",
-      "since": "2027-01-01"
+      "since": "2027-01-02"
     },
     "f4ah6o/c4-excalidraw": {
       "classification": "integration",
@@ -16,7 +16,7 @@
         "moon-binstall.json"
       ],
       "repository": "f4ah6o/c4-excalidraw",
-      "since": "2027-01-01"
+      "since": "2027-01-02"
     },
     "f4ah6o/dsh.mbt": {
       "classification": "adoption",
@@ -41,7 +41,7 @@
         "README.md: moon binstall f4ah6o/moon-fuzz"
       ],
       "repository": "f4ah6o/moon-fuzz",
-      "since": "2027-01-01"
+      "since": "2027-01-02"
     },
     "f4ah6o/moon-wipe": {
       "classification": "integration",
@@ -57,15 +57,15 @@
         "moon-binstall.json"
       ],
       "repository": "f4ah6o/unwasm",
-      "since": "2027-01-01"
+      "since": "2027-01-02"
     }
   },
-  "body_sha256": "0301f502446be61abc29b5227f2a35335f8d4f1c7299acb5a1960fbf2675abf0",
+  "body_sha256": "7201fe9174b3fae4d1a6d888528d17788a343a40c87ecee8ff89f9ef9ca2a5e1",
   "candidates": {
     "andrew/ultimate-awesome": {
       "coordinate": "andrew/ultimate-awesome",
       "description": "Every awesome list on every topic, including awesome lists of awesome lists, updated daily.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "andrew/ultimate-awesome",
       "sources": [
@@ -74,22 +74,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -292,7 +292,7 @@
     "bruceskingle/bruce-quiz-party": {
       "coordinate": "bruceskingle/bruce-quiz-party",
       "description": "A quiz party Application",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "bruceskingle/bruce-quiz-party",
       "sources": [
@@ -301,22 +301,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -2369,7 +2369,7 @@
     "cdalton713/work-graph": {
       "coordinate": "cdalton713/work-graph",
       "description": "Plan and run a large multi-PR effort as a Linear dependency graph, with coding-agent workers and a live graph page",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "cdalton713/work-graph",
       "sources": [
@@ -2378,22 +2378,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -7604,171 +7604,6 @@
         }
       }
     },
-    "ddd12345-d/retest-audit": {
-      "coordinate": "DDD12345-D/retest-audit",
-      "description": "Offline MoonBit library and CLI for auditing transcription of repeated quality-control measurements against a reviewed reference.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "DDD12345-D/retest-audit",
-      "repository": "DDD12345-D/retest-audit",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "delicious486/moonsaml": {
-      "coordinate": "delicious486/moonsaml",
-      "description": "Pure cross-platform Sans-IO W3C Exc-C14N / XML-DSig engine, Anti-XSW (1-8) formal verifier, and OASIS SAML 2.0 protocol stack for MoonBit.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "delicious486/moonsaml",
-      "repository": "delicious486/moonsaml",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "delightor/s2geo": {
-      "coordinate": "DeLightor/s2geo",
-      "description": "Pure MoonBit S2 spherical cell indexing and region covering library.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "DeLightor/s2geo",
-      "repository": "DeLightor/s2geo",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "delthin/moon-a2ui": {
-      "coordinate": "Delthin/moon-a2ui",
-      "description": "A2UI protocol messages and surface state for MoonBit.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Delthin/moon_a2ui",
-      "repository": "Delthin/moon-a2ui",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "delthin/moon-license-scan": {
-      "coordinate": "Delthin/moon-license-scan",
-      "description": "Find and review per-file license evidence in local release trees.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Delthin/moon_license_scan",
-      "repository": "Delthin/moon-license-scan",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
     "delthin/moon-repomix": {
       "coordinate": "Delthin/moon-repomix",
       "description": "Generate AI-ready repository context with native AST compression, Git diffs/history, HTTPS inputs and exact o200k token counts.",
@@ -7868,39 +7703,6 @@
         }
       }
     },
-    "derk2006/moonsso": {
-      "coordinate": "Derk2006/moonsso",
-      "description": "NTLMv2 challenge-response for MoonBit, without FFI",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Derk2006/moonsso",
-      "repository": "Derk2006/moonsso",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
     "derk2006/sarifkit": {
       "coordinate": "Derk2006/sarifkit",
       "description": "Pure MoonBit SARIF 2.1.0 report builder, validator and merger",
@@ -7963,39 +7765,6 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
-          "status": "unsupported"
-        }
-      }
-    },
-    "derk2006new/spanlab": {
-      "coordinate": "Derk2006new/SpanLab",
-      "description": "Planar frame and truss analysis with member loads, moving envelopes and vibration response",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Derk2006new/spanlab",
-      "repository": "Derk2006new/SpanLab",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
           "status": "unsupported"
         }
       }
@@ -8229,138 +7998,6 @@
         }
       }
     },
-    "dieci-faust/moon-fwcheck": {
-      "coordinate": "Dieci-Faust/Moon-Fwcheck",
-      "description": "A pure-MoonBit static analyzer and packet-trace simulator for iptables-save and CIDR ACL firewall policies.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Dieci-Faust/moon_fwcheck",
-      "repository": "Dieci-Faust/Moon-Fwcheck",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dieci-faust/moon-fwcheck-playgrounds": {
-      "coordinate": "Dieci-Faust/Moon-Fwcheck-Playgrounds",
-      "description": "A MoonBit example of rendering an offline iptables analysis and a packet trace as SARIF.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Dieci-Faust/fwcheck_consumer",
-      "repository": "Dieci-Faust/Moon-Fwcheck-Playgrounds",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dieci-faust/moon-netpol": {
-      "coordinate": "Dieci-Faust/Moon-Netpol",
-      "description": "\u7528 MoonBit \u79bb\u7ebf\u5206\u6790 Kubernetes NetworkPolicy\uff0c\u5224\u65ad\u540c\u4e00\u6216\u4e0d\u540c\u547d\u540d\u7a7a\u95f4\u7684 Pod \u4e4b\u95f4\u662f\u5426\u5141\u8bb8 TCP \u8fde\u63a5\uff0c\u5e76\u5217\u51fa\u51fa\u7ad9\u548c\u5165\u7ad9\u7b56\u7565\u7684\u547d\u4e2d\u89c4\u5219\u4e0e\u672a\u547d\u4e2d\u539f\u56e0\u3002",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Dieci-Faust/moon_netpol",
-      "repository": "Dieci-Faust/Moon-Netpol",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dieci-faust/moon-nftcheck": {
-      "coordinate": "Dieci-Faust/Moon-Nftcheck",
-      "description": "\u57fa\u4e8e MoonBit \u7684 IPv4 nftables \u79bb\u7ebf\u68c0\u67e5\u5668\u3002\u53ef\u8ffd\u8e2a TCP \u67e5\u8be2\u5728\u591a\u6761 input \u57fa\u7840\u94fe\u4e2d\u7684\u88c1\u51b3\u8def\u5f84\uff0c\u5e76\u4e0e iptables \u7684 INPUT \u94fe\u5bf9\u7167\u3002",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Dieci-Faust/moon_nftcheck",
-      "repository": "Dieci-Faust/Moon-Nftcheck",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
     "dijdzv/moon-release": {
       "coordinate": "dijdzv/moon-release",
       "description": "Automated release management tool for MoonBit",
@@ -8464,307 +8101,6 @@
         }
       }
     },
-    "dimon-83/moonflux": {
-      "coordinate": "dimon-83/moonflux",
-      "description": "moonflux \u2014 a MoonBit full-stack streaming platform (Fluvio-class capability, independently built).",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dimon-83/moonflux",
-      "repository": "dimon-83/moonflux",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "asset": "moonflux-0.1.7-linux-x86_64.tar.gz",
-          "binary": "moonflux",
-          "reason": "resolved",
-          "repository": "dimon-83/moonflux",
-          "since": "2027-01-01",
-          "status": "verified",
-          "tag": "v0.1.7"
-        }
-      }
-    },
-    "dimondtree/moonbit-ibis": {
-      "coordinate": "dimondtree/moonbit-ibis",
-      "description": "Clean-room pure MoonBit ANSI/EIA-656 IBIS (.ibs) semiconductor I/O buffer model codec, IBISCHK-style physical compliance auditor, DC load-line solver, lossless Bergeron transmission-line reflection simulator, and SVG/HTML SI visualization",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dimondtree/ibis",
-      "repository": "dimondtree/moonbit-ibis",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dinecillaelianna-stack/moonlut": {
-      "coordinate": "dinecillaelianna-stack/MoonLUT",
-      "description": "Parse and sample 3D .cube color lookup tables in pure MoonBit.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dinecillaelianna-stack/moonlut",
-      "repository": "dinecillaelianna-stack/MoonLUT",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dingjy6/moon-typesense": {
-      "coordinate": "dingjy6/moon-typesense",
-      "description": "Native Typesense client for MoonBit with selective import repair, highlighted snippets and federated hybrid search.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dingjy6/typesense",
-      "repository": "dingjy6/moon-typesense",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dingyinpc/moon-board-ai": {
-      "coordinate": "dingyinpc/moon-board-ai",
-      "description": "Game-agnostic board game AI engine and SDK in MoonBit: PVS+LMR+History Alpha-Beta with quiescence & transposition tables, UCT MCTS, Arena Elo benchmarks, UCI 2006 / UCCI 3.0 interfaces, and Chess/Xiangqi/Gomoku support.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dingyinpc/moon-board-ai",
-      "repository": "dingyinpc/moon-board-ai",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dingyu824/moonmsdf": {
-      "coordinate": "dingyu824/MoonMSDF",
-      "description": "Pure MoonBit multi-channel signed distance field (SDF/PSDF/MSDF/MTSDF) generator, SVG/TrueType outline extractor, error correction, and atlas toolkit with zero third-party dependencies.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dingyu824/moonmsdf",
-      "repository": "dingyu824/MoonMSDF",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dizaoyechenzui-bit/rowanchor": {
-      "coordinate": "dizaoyechenzui-bit/RowAnchor",
-      "description": "Carry manual notes across regenerated tables without confusing reused IDs.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dizaoyechenzui-bit/rowanchor",
-      "repository": "dizaoyechenzui-bit/RowAnchor",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dlystar/hanziglyph": {
-      "coordinate": "dlystar/hanziglyph",
-      "description": "A Hanzi morphology engine for MoonBit: strokes, radicals, IDS decomposition, structure classification and component lookup.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dlystar/hanziglyph",
-      "repository": "dlystar/hanziglyph",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dmulizhihui/kube-route-lint": {
-      "coordinate": "dmulizhihui/kube-route-lint",
-      "description": "Offline Kubernetes route checks across Ingress, Service and Pod templates",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dmulizhihui/kube_route_lint",
-      "repository": "dmulizhihui/kube-route-lint",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
     "doffice/moonpermit": {
       "coordinate": "doffice/moonpermit",
       "description": "Proof-carrying effect plans and least-authority runtime for AI agents",
@@ -8860,105 +8196,6 @@
         "linux-x86_64": {
           "reason": "no_release",
           "since": "2026-11-11",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dootask/formula-moonbit": {
-      "coordinate": "dootask/formula-moonbit",
-      "description": "Zero-dependency pure MoonBit isomorphic spreadsheet and Bitable formula engine",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dootask/formula",
-      "repository": "dootask/formula-moonbit",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_release",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dootask/tools": {
-      "coordinate": "dootask/tools",
-      "description": "Official MoonBit 1.0 SDK for DooTask MicroApps (Protocol v2 + Server Client)",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "dootask/tools",
-      "repository": "dootask/tools",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        }
-      }
-    },
-    "dou292/moon_hdbscan": {
-      "coordinate": "Dou292/moon_hdbscan",
-      "description": "Pure MoonBit Hierarchical Density-Based Spatial Clustering (HDBSCAN) with dual-path MST, GLOSH outlier scoring, out-of-sample prediction, and DBCV validation.",
-      "first_seen": "2027-01-01",
-      "kind": "github",
-      "module": "Dou292/moon_hdbscan",
-      "repository": "Dou292/moon_hdbscan",
-      "sources": [
-        "mooncakes"
-      ],
-      "targets": {
-        "darwin-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "darwin-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-aarch64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
-          "status": "unsupported"
-        },
-        "linux-x86_64": {
-          "reason": "no_matching_asset",
-          "since": "2027-01-01",
           "status": "unsupported"
         }
       }
@@ -10613,7 +9850,7 @@
     },
     "enhansome/ultimate-enhansome": {
       "coordinate": "enhansome/ultimate-enhansome",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "enhansome/ultimate-enhansome",
       "sources": [
@@ -10622,22 +9859,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -10907,7 +10144,7 @@
     },
     "f4ah6o/bpmn.mbt": {
       "coordinate": "f4ah6o/bpmn.mbt",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "f4ah6o/bpmn.mbt",
       "sources": [
@@ -10919,13 +10156,13 @@
           "binary": "bpmn",
           "reason": "resolved",
           "repository": "f4ah6o/bpmn.mbt",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.25"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
@@ -10933,7 +10170,7 @@
           "binary": "bpmn",
           "reason": "resolved",
           "repository": "f4ah6o/bpmn.mbt",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.25"
         },
@@ -10942,7 +10179,7 @@
           "binary": "bpmn",
           "reason": "resolved",
           "repository": "f4ah6o/bpmn.mbt",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.25"
         }
@@ -10951,7 +10188,7 @@
     "f4ah6o/c4-excalidraw": {
       "coordinate": "f4ah6o/c4-excalidraw",
       "description": "LikeC4 / Structurizr to Excalidraw",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "f4ah6o/c4-excalidraw",
       "sources": [
@@ -10963,13 +10200,13 @@
           "binary": "c4-excalidraw",
           "reason": "resolved",
           "repository": "f4ah6o/c4-excalidraw",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.1"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
@@ -10977,7 +10214,7 @@
           "binary": "c4-excalidraw",
           "reason": "resolved",
           "repository": "f4ah6o/c4-excalidraw",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.1"
         },
@@ -10986,7 +10223,7 @@
           "binary": "c4-excalidraw",
           "reason": "resolved",
           "repository": "f4ah6o/c4-excalidraw",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "2026.12.1"
         }
@@ -11294,7 +10531,7 @@
     "f4ah6o/moon-fuzz": {
       "coordinate": "f4ah6o/moon-fuzz",
       "description": "Pure MoonBit fuzzing library, deterministic byte mutator, content-addressed corpus, shrinker, and coverage-guided campaign engine",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "module": "f4ah6o/moon-fuzz",
       "repository": "f4ah6o/moon-fuzz",
@@ -11308,7 +10545,7 @@
           "binary": "moon-fuzz",
           "reason": "resolved",
           "repository": "f4ah6o/moon-fuzz",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.2"
         },
@@ -11317,7 +10554,7 @@
           "binary": "moon-fuzz",
           "reason": "resolved",
           "repository": "f4ah6o/moon-fuzz",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.2"
         },
@@ -11326,7 +10563,7 @@
           "binary": "moon-fuzz",
           "reason": "resolved",
           "repository": "f4ah6o/moon-fuzz",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.2"
         },
@@ -11335,7 +10572,7 @@
           "binary": "moon-fuzz",
           "reason": "resolved",
           "repository": "f4ah6o/moon-fuzz",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.2"
         }
@@ -11423,7 +10660,7 @@
     "f4ah6o/unwasm": {
       "coordinate": "f4ah6o/unwasm",
       "description": "AOT WebAssembly to Pure MoonBit transpiler (wasm2go-style) with multi-package chunking for large modules like unkernel-up.wasm",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "module": "f4ah6o/unwasm",
       "repository": "f4ah6o/unwasm",
@@ -11437,13 +10674,13 @@
           "binary": "unwasm",
           "reason": "resolved",
           "repository": "f4ah6o/unwasm",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.1"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
@@ -11451,7 +10688,7 @@
           "binary": "unwasm",
           "reason": "resolved",
           "repository": "f4ah6o/unwasm",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.1"
         },
@@ -11460,7 +10697,7 @@
           "binary": "unwasm",
           "reason": "resolved",
           "repository": "f4ah6o/unwasm",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "verified",
           "tag": "v0.1.1"
         }
@@ -11532,7 +10769,7 @@
     "gabmacn/source-sentry": {
       "coordinate": "gabmacn/source-sentry",
       "description": "Tracks documentation and records against the repository sources they describe.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "gabmacn/source-sentry",
       "sources": [
@@ -11541,22 +10778,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -11645,7 +10882,7 @@
     "happyamos/bashmenu-rs": {
       "coordinate": "HappyAmos/bashmenu-rs",
       "description": "A highly configurable and adaptable TUI menu system.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "HappyAmos/bashmenu-rs",
       "sources": [
@@ -11654,22 +10891,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -11709,7 +10946,7 @@
     "jjmartres/apollosim": {
       "coordinate": "jjmartres/apollosim",
       "description": "A graphical terminal simulator of the Apollo missions, built around the Apollo Guidance Computer \u2014 in Rust",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "jjmartres/apollosim",
       "sources": [
@@ -11718,22 +10955,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13188,7 +12425,7 @@
     "nilesh-patil/sciart": {
       "coordinate": "nilesh-patil/sciart",
       "description": "Real-time science art for the terminal : physics, chemistry, biology, Earth and space",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "nilesh-patil/sciart",
       "sources": [
@@ -13197,22 +12434,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13281,7 +12518,7 @@
     },
     "pikachumetal/update-manager": {
       "coordinate": "pikachumetal/Update-Manager",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "pikachumetal/Update-Manager",
       "sources": [
@@ -13290,22 +12527,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13377,7 +12614,7 @@
     "sachinyadavaug20/meow": {
       "coordinate": "SachinyadavAug20/meow",
       "description": "A minimal, zero-bloat, cross-platform GUI text editor in Rust using GPUI.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "SachinyadavAug20/meow",
       "sources": [
@@ -13386,29 +12623,29 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
     },
     "teknoloji-filozoflari/nova-store": {
       "coordinate": "Teknoloji-Filozoflari/Nova-Store",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "Teknoloji-Filozoflari/Nova-Store",
       "sources": [
@@ -13417,22 +12654,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13440,7 +12677,7 @@
     "tienduc120/overlay-monitor": {
       "coordinate": "tienduc120/overlay-monitor",
       "description": "A small Windows overlay that shows FPS and CPU, GPU, and memory load and temperature over your desktop and borderless games. One Rust app with no injection, in place of HWiNFO + RTSS + DesktopOverlayHost.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "tienduc120/overlay-monitor",
       "sources": [
@@ -13449,22 +12686,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13504,7 +12741,7 @@
     "tunapeanuts/yozakura-gallery": {
       "coordinate": "tunapeanuts/yozakura-gallery",
       "description": "A gallery of animated themes for the terminal, each a scene in one Rust file, with an app to watch them and the ratatui tools they are drawn with.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "tunapeanuts/yozakura-gallery",
       "sources": [
@@ -13513,22 +12750,22 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_release",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
@@ -13725,6 +12962,1329 @@
         }
       }
     },
+    "xie-wei10/moonbit-gorilla": {
+      "coordinate": "xie-wei10/moonbit-gorilla",
+      "description": "Gorilla \u538b\u7f29\u5f52\u6863\u4e0e MoonPromQL \u67e5\u8be2\u6570\u636e\u6e90\u9002\u914d",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xie-wei10/gorilla",
+      "repository": "xie-wei10/moonbit-gorilla",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiefei-coding/moonbit-wfc": {
+      "coordinate": "xiefei-coding/moonbit-wfc",
+      "description": "\u53ef\u590d\u73b0\u7684\u90bb\u63a5\u7ea6\u675f\u4f20\u64ad\u3001\u56de\u6eaf\u548c\u77db\u76fe\u62a5\u544a",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiefei-coding/wfc",
+      "repository": "xiefei-coding/moonbit-wfc",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiewenchen/moonbit-work": {
+      "coordinate": "xiewenchen/moonbit-work",
+      "description": "\u7eaf MoonBit \u5b9e\u73b0\u7684\u540e\u7aef\u5f00\u53d1\u5e73\u53f0\uff1aRedis / PostgreSQL \u534f\u8bae\u9a71\u52a8 + HTTP 1.1 \u670d\u52a1\u7aef + \u5e94\u7528\u6846\u67b6\u5c42\u4e0e\u5de5\u5177\u94fe",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiewenchen/moonbit-platform",
+      "repository": "xiewenchen/moonbit-work",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiguaap6y3/moon-httpsig": {
+      "coordinate": "xiguaAp6y3/moon-httpsig",
+      "description": "RFC 9421 HTTP Message Signatures canonicalization, HMAC signing, verification, and policy toolkit for MoonBit.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiguaAp6y3/moon-httpsig",
+      "repository": "xiguaAp6y3/moon-httpsig",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiguaap6y3/moon_sf2": {
+      "coordinate": "xiguaAp6y3/moon_sf2",
+      "description": "Pure MoonBit SoundFont2 (SF2) parser and General MIDI polyphonic wavetable synthesizer with zero C FFI.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiguaAp6y3/moon_sf2",
+      "repository": "xiguaAp6y3/moon_sf2",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiguaap6y3/moonbit-casbin": {
+      "coordinate": "xiguaAp6y3/moonbit-casbin",
+      "description": "Casbin-style authorization engine in MoonBit: model-driven policy configuration, matcher and effect evaluation, RBAC role hierarchy, and an in-memory policy store.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiguaAp6y3/moonbit-casbin",
+      "repository": "xiguaAp6y3/moonbit-casbin",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiguaap6y3/moondelta-core": {
+      "coordinate": "xiguaAp6y3/moondelta-core",
+      "description": "MoonBit-native Delta Lake table-format kernel: transaction log replay, snapshots, time travel, scan planning and append writes.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiguaAp6y3/moondelta-core",
+      "repository": "xiguaAp6y3/moondelta-core",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xiguaap6y3/moonmtx": {
+      "coordinate": "xiguaAp6y3/moonmtx",
+      "description": "Matrix Client-Server API SDK core for MoonBit: identifiers, event model, request builders, error model and a resumable /sync state machine. Sans-IO; bring your own HTTP transport.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xiguaAp6y3/moonmtx",
+      "repository": "xiguaAp6y3/moonmtx",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xilaitl/moobile": {
+      "coordinate": "XiLaiTL/moobile",
+      "description": "MoonBit UI for mobile: Android, iOS and Web from one rabbita (TEA) app, rendered by React Native",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XiLaiTL/moobile",
+      "repository": "XiLaiTL/moobile",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xilaitl/skillpress": {
+      "coordinate": "XiLaiTL/skillpress",
+      "description": "\u628a\u5199\u7ed9 AI \u770b\u7684 skill \u5370\u6210\u7ed9\u4eba\u770b\u7684\u7ad9\u70b9\uff1a\u4e66\u67b6\u6811 / \u672c\u9875\u76ee\u5f55 / \u7ad9\u5185\u641c\u7d22 / \u4ee3\u7801\u9ad8\u4eae\uff0c\u53e6\u51fa llms.txt \u4e0e\u6bcf\u9875\u539f\u6587",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XiLaiTL/skillpress",
+      "repository": "XiLaiTL/skillpress",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "ximo-156/moonripple": {
+      "coordinate": "ximo-156/MoonRipple",
+      "description": "MoonImpact: change-impact and selective regression-test planning for MoonBit modules and Vue/TypeScript projects, written in MoonBit. Also ships the moonlint convention linter.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "ximo-156/moonlint",
+      "repository": "ximo-156/MoonRipple",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xinghuoq/moonorbit": {
+      "coordinate": "xinghuoQ/MoonOrbit",
+      "description": "Local-first dual-link Markdown editor, CommonMark 0.31.2 parser, and knowledge graph engine written in MoonBit.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xinghuoQ/moon_orbit",
+      "repository": "xinghuoQ/MoonOrbit",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xingsiyi/moonprocesslens": {
+      "coordinate": "xingsiyi/MoonProcessLens",
+      "description": "Petri-net discovery and model alignment, BPMN control flow, XES/PNML exchange and process diagnostics",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xingsiyi/processlens",
+      "repository": "xingsiyi/MoonProcessLens",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xingsiyi/moonsdmx": {
+      "coordinate": "xingsiyi/MoonSDMX",
+      "description": "Structure-aware multidimensional statistical data exchange for MoonBit",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xingsiyi/moonsdmx",
+      "repository": "xingsiyi/MoonSDMX",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xingwangzhe/files_tree": {
+      "coordinate": "xingwangzhe/files_tree",
+      "description": "recursively builds and displays directory structures in ASCII tree format.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xingwangzhe/files_tree",
+      "repository": "xingwangzhe/files_tree",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xingwangzhe/moonbit_license_checker": {
+      "coordinate": "xingwangzhe/moonbit_license_checker",
+      "description": "A MoonBit-based tool for checking and reporting licenses of packages.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xingwangzhe/license_checker",
+      "repository": "xingwangzhe/moonbit_license_checker",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xingwangzhe/style_print": {
+      "coordinate": "xingwangzhe/style_print",
+      "description": "ANSI terminal styling: colors & text styles (truecolor).",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xingwangzhe/style_print",
+      "repository": "xingwangzhe/style_print",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xinorigin/moon-cel": {
+      "coordinate": "XinOrigin/moon-cel",
+      "description": "Pure-MoonBit CEL engine for native, JS, and Wasm, with RE2 Unicode regex, embedded IANA TZDB 2026f historical offsets, optionals, static cost bounds, and partial evaluation.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XinOrigin/moon_cel",
+      "repository": "XinOrigin/moon-cel",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xinorigin/moon-warc": {
+      "coordinate": "XinOrigin/moon-warc",
+      "description": "Pure-MoonBit ISO 28500 WARC 1.0/1.1, constant-memory resumable InflateStream/.warc.gz codec, zero-dependency PKWARE ZIP Store & WACZ 1.1.1 packager/verifier, MD5/SHA-1/SHA-256/SHA-384/SHA-512 fail-closed verifier, RFC 3986 URI & SURT/CDXJ/CDX-11 indexer, \u00a79 segmentation, FineWeb AI corpus cleaner/LSH deduplicator, and conformance validator.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XinOrigin/moon_warc",
+      "repository": "XinOrigin/moon-warc",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xinorigin/sqlopt": {
+      "coordinate": "XinOrigin/sqlopt",
+      "description": "Pure-MoonBit cost-based SQL query optimizer (O0..O8: 6-state NullAbs, Cascades Memo, DPhyp hypergraph bushy joins, ColIndex PK/UnclusteredCSR, sorted StrCol dictionaries, 64-row ZoneMaps, Whole-Stage Push Fusion, O8 flat compiled pipeline; Round 10 adds RIGHT/FULL/NATURAL JOIN, CREATE VIEW, INSERT ... SELECT, window functions, IN-list hash set, LIKE prefix, IS NULL probe, Top-K heap, WITH column aliases, UNION DISTINCT, WITH RECURSIVE; 92/92 moon prove Z3 goals across 44 theorems, SQLite 3.45.1 180/180 differential conformance, G01-G30 anti-overfit genbench, 248/248 tests x 4 backends).",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XinOrigin/sqlopt",
+      "repository": "XinOrigin/sqlopt",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlh123jjj/moonbit-visual-debug": {
+      "coordinate": "xlh123jjj/moonbit-visual-debug",
+      "description": "Visual algorithm debugging overlays and SVG/HTML report generation for MoonBit.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlh123jjj/moonbit-visual-debug",
+      "repository": "xlh123jjj/moonbit-visual-debug",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moon-fdt": {
+      "coordinate": "xlyyyyyy112/moon-fdt",
+      "description": "Flattened Devicetree codec, overlay application and structural diff",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moon-fdt",
+      "repository": "xlyyyyyy112/moon-fdt",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moon-nbd": {
+      "coordinate": "xlyyyyyy112/moon-nbd",
+      "description": "A MoonBit Network Block Device client",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moon-nbd",
+      "repository": "xlyyyyyy112/moon-nbd",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moon-qcow": {
+      "coordinate": "xlyyyyyy112/moon-qcow",
+      "description": "Read-only QCOW2 parsing with DEFLATE/Zstandard, backing chains, snapshots and incremental backup ranges.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moon-qcow",
+      "repository": "xlyyyyyy112/moon-qcow",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moonbit-fuse": {
+      "coordinate": "xlyyyyyy112/moonbit-fuse",
+      "description": "MoonBit Binary Fuse filters with deterministic bounded construction",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moon-fuse",
+      "repository": "xlyyyyyy112/moonbit-fuse",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moonbit-json-jcs": {
+      "coordinate": "xlyyyyyy112/moonbit-json-jcs",
+      "description": "Strict JSON parsing and deterministic JSON canonicalization for MoonBit.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moonbit-json-jcs",
+      "repository": "xlyyyyyy112/moonbit-json-jcs",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlyyyyyy112/moonbit-mirostat": {
+      "coordinate": "xlyyyyyy112/moonbit-mirostat",
+      "description": "Model-independent Mirostat adaptive text sampling for MoonBit",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlyyyyyy112/moonbit-mirostat",
+      "repository": "xlyyyyyy112/moonbit-mirostat",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlz-star/gpui-mbt": {
+      "coordinate": "xlz-star/gpui-mbt",
+      "description": "GPUI-style GPU-accelerated UI framework for MoonBit (macOS, Windows, Linux, iOS, Android, HarmonyOS NEXT)",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlz-star/gpui-mbt",
+      "repository": "xlz-star/gpui-mbt",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlz-star/moonbow": {
+      "coordinate": "xlz-star/moonbow",
+      "description": "Moonbow is a GPUI-style, GPU-accelerated UI framework written in MoonBit for macOS, Windows, Linux, iOS, Android, HarmonyOS NEXT and the web.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlz-star/moonbow",
+      "repository": "xlz-star/moonbow",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlz-star/moonbow_secure_storage": {
+      "coordinate": "xlz-star/moonbow_secure_storage",
+      "description": "Platform secure storage for Moonbow applications.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlz-star/moonbow_secure_storage",
+      "repository": "xlz-star/moonbow_secure_storage",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xlz-star/moonbow_webview": {
+      "coordinate": "xlz-star/moonbow_webview",
+      "description": "System WebView for Moonbow applications on iOS, Android, HarmonyOS NEXT, macOS and Windows.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xlz-star/moonbow_webview",
+      "repository": "xlz-star/moonbow_webview",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xmcbdggh/moonreach": {
+      "coordinate": "XMcbdggh/moonreach",
+      "description": "Tool-call reachability evaluation toolkit for LLM agents",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "XMcbdggh/moonreach",
+      "repository": "XMcbdggh/moonreach",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xmyd0915/moonar": {
+      "coordinate": "xmyd0915/moonar",
+      "description": "Create, edit and compare ar, GNU thin and Microsoft COFF libraries in MoonBit",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xmyd0915/moonar",
+      "repository": "xmyd0915/moonar",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xmyd0915/moonpar2": {
+      "coordinate": "xmyd0915/moonpar2",
+      "description": "Streaming PAR2 recovery for Unicode directory trees",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xmyd0915/moonpar2",
+      "repository": "xmyd0915/moonpar2",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xmyd0915/moonpkgconfig": {
+      "coordinate": "xmyd0915/moonpkgconfig",
+      "description": "Source-aware pkg-config metadata parsing and native dependency inspection in MoonBit",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xmyd0915/moonpkgconfig",
+      "repository": "xmyd0915/moonpkgconfig",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "asset": "moonpkgconfig-0.4.1-linux-x86_64.zip",
+          "binary": "moonpkgconfig",
+          "reason": "resolved",
+          "repository": "xmyd0915/moonpkgconfig",
+          "since": "2027-01-02",
+          "status": "verified",
+          "tag": "v0.4.1"
+        }
+      }
+    },
+    "xmyd0915/moonvtu": {
+      "coordinate": "xmyd0915/moonvtu",
+      "description": "Read, filter and write VTK XML unstructured grids with their result fields",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xmyd0915/moonvtu",
+      "repository": "xmyd0915/moonvtu",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xmyd0915/trailstamp": {
+      "coordinate": "xmyd0915/trailstamp",
+      "description": "Locate photographs on GPS tracks using the camera clock and write GPS-tagged JPEG copies or XMP sidecars",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xmyd0915/trailstamp",
+      "repository": "xmyd0915/trailstamp",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_matching_asset",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xqnode/cueweave": {
+      "coordinate": "xqnode/cueweave",
+      "description": "Offline subtitle segmentation from timed words with inspectable break decisions.",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xqnode/cueweave",
+      "repository": "xqnode/cueweave",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xrr2016/meow": {
+      "coordinate": "xrr2016/meow",
+      "description": "A meow library",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xrr2016/meow",
+      "repository": "xrr2016/meow",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
+    "xrr2016/moonbit-tui": {
+      "coordinate": "xrr2016/moonbit-tui",
+      "first_seen": "2027-01-02",
+      "kind": "github",
+      "module": "xrr2016/tui",
+      "repository": "xrr2016/moonbit-tui",
+      "sources": [
+        "mooncakes"
+      ],
+      "targets": {
+        "darwin-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "darwin-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-aarch64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        },
+        "linux-x86_64": {
+          "reason": "no_release",
+          "since": "2027-01-02",
+          "status": "unsupported"
+        }
+      }
+    },
     "yoichiozaki/dotfiles": {
       "coordinate": "yoichiozaki/dotfiles",
       "first_seen": "2026-11-11",
@@ -13759,7 +14319,7 @@
     "yungsnat/apollinaireascii": {
       "coordinate": "yungSNAT/ApollinaireASCII",
       "description": "ASCII art generator that turns images, video, text and Mermaid diagrams into real ASCII characters. Rust CLI, library and browser editor with 24 FIGlet and TOIlet fonts and animation.",
-      "first_seen": "2027-01-01",
+      "first_seen": "2027-01-02",
       "kind": "github",
       "repository": "yungSNAT/ApollinaireASCII",
       "sources": [
@@ -13768,27 +14328,27 @@
       "targets": {
         "darwin-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "darwin-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-aarch64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         },
         "linux-x86_64": {
           "reason": "no_matching_asset",
-          "since": "2027-01-01",
+          "since": "2027-01-02",
           "status": "unsupported"
         }
       }
     }
   },
-  "catalog_updated": "2027-01-01",
+  "catalog_updated": "2027-01-02",
   "version": 1
 }
